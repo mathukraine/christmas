@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Домашнє завдання: дроби та відсотки (5–6 клас)</title>
+<meta name="claude:search" content="Домашнє завдання з математики для 5–6 класів за підручником Істера (з детальним звітом): звичайні й десяткові дроби, відсотки, середнє арифметичне. 40 веселих задач про піцу, дракончиків і котів, кожна правильна відповідь запалює іграшку на ялинці, зверху блимає гірлянда.">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}body{margin:0;background:#0d1f4a linear-gradient(#08122f,#173a72 60%,#2a1f4a);min-height:100vh;color:#f4f8ff;font:500 17px/1.45 Nunito,system-ui,sans-serif}
+main{position:relative;max-width:760px;margin:auto;padding:16px;text-align:center}
+h1,h2{font-family:Lobster,cursive;font-weight:400;margin:8px 0}h1{font-size:clamp(34px,8vw,58px);color:#ffd45c;text-shadow:0 4px 0 #b3263e}h2{font-size:30px}
+#snow{position:fixed;inset:0;pointer-events:none}
+#lights{position:sticky;top:env(safe-area-inset-top,0);z-index:5;display:flex;justify-content:space-between;height:52px;border-top:3px solid #2f7a55;margin:0 -8px}
+#lights i{--c:#ff4d6d;width:12px;height:20px;margin-top:5px;border-radius:40% 40% 50% 50%;background:var(--c);animation:glow 1.2s ease-in-out infinite}
+#lights i:nth-child(4n+2){--c:#ffd45c}#lights i:nth-child(4n+3){--c:#4be3a0}#lights i:nth-child(4n){--c:#5cb8ff}
+#lights i:nth-child(3n+2){animation-delay:-.4s}#lights i:nth-child(3n){animation-delay:-.8s}#lights i:nth-child(even){margin-top:15px}
+@keyframes glow{0%,100%{box-shadow:0 0 8px 3px var(--c),0 0 26px 10px var(--c);filter:brightness(1.4);opacity:1}50%{box-shadow:0 0 1px 0 var(--c);filter:brightness(.6);opacity:.35}}
+button{font:800 17px Nunito,system-ui,sans-serif;cursor:pointer;border:2px solid transparent;border-radius:16px;padding:10px 18px;background:#f4f8ff;color:#10214d}
+button:focus-visible{outline:3px solid #ffd45c;outline-offset:2px}.main{background:#e5385a;color:#fff;box-shadow:0 5px 0 #8f1730;margin:6px}
+details{text-align:left;background:#ffffff14;border-radius:14px;padding:10px 14px;margin:14px 0}summary{cursor:pointer;font-weight:800}details li{margin:3px 0}
+.card{background:#fff;color:#14265a;border-radius:26px;padding:20px 14px;border:6px dashed #e5385a;margin-top:12px}
+.q{font-size:21px;font-weight:800;margin:10px 0 18px}.o{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.o button{background:#eaf1ff;font-size:19px;min-height:64px}.o .ok{background:#8ff0b8;border-color:#12834b}.o .no{background:#ffb8c3;border-color:#b3263e}
+.f{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.2;font-style:normal}.f b{border-bottom:2px solid;padding:0 5px;font-weight:inherit}.f i{font-style:normal;padding:0 5px}
+sup,sub{line-height:0;font-size:.65em}.rt{white-space:nowrap}.rt sup{margin-right:-.2em}.ov{border-top:2px solid;padding:0 2px;margin-left:1px}
+.sy{display:inline-block;border-left:3px solid;padding-left:8px;text-align:left;vertical-align:middle;margin:4px 4px}
+.sk{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}.sk button{font-size:15px;padding:8px 14px;background:#fff3cf;border-color:#e0a800}
+.stat{display:inline-block;min-width:104px;background:#ffffff1a;border-radius:16px;padding:10px 14px;margin:4px;font-size:15px}.stat b{font-size:24px}
+.rp{background:#fff;color:#14265a;border-radius:18px;padding:12px 14px;margin:10px 0;text-align:left;border-left:8px solid #8796b8}.rp.ok{border-color:#12b76a}.rp.bad{border-color:#e5385a}.rp.skip{border-color:#f0a500}.rp h4{margin:0 0 4px;font-size:16px}.rp p{margin:6px 0}.rt0{font-size:13px;color:#5b6b92}.rq{font-weight:800;margin:6px 0}.why{font-size:15px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;color:#14265a;border-radius:14px;overflow:hidden;font-size:14px}.tbl td,.tbl th{padding:8px 10px;border-bottom:1px solid #dbe4f7;text-align:left}.tbl td:not(:first-child),.tbl th:not(:first-child){text-align:center}
+@media print{#lights,#snow,.sk,button{display:none!important}body{background:#fff;color:#000}h1,h2{color:#000;text-shadow:none}.rp{break-inside:avoid}}
+.bar{height:10px;background:#d8e2f7;border-radius:9px;overflow:hidden}.bar div{height:100%;background:repeating-linear-gradient(45deg,#e5385a 0 10px,#fff 10px 20px)}
+.mood{font-size:42px}
+.tree{display:block;width:100%;max-width:520px;max-height:78vh;margin:8px auto;filter:drop-shadow(0 8px 24px #0008)}
+.halo{animation:tw 1.8s ease-in-out infinite}@keyframes tw{50%{opacity:.12}}.now{animation:tw 1s infinite}
+.late{transform-box:fill-box;transform-origin:center;animation:late .9s ease-out both}@keyframes late{0%{transform:scale(.1);opacity:0}55%{transform:scale(2.4);opacity:1}100%{transform:scale(1);opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop 1s ease-out}@keyframes pop{0%{transform:scale(.2)}50%{transform:scale(2.6)}100%{transform:scale(1)}}
+.play .tree{max-height:40vh}
+@media(min-width:900px){main:has(.play){max-width:1120px}.play{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:start}.play .tree{max-height:80vh}}
+</style></head><body>
+<canvas id="snow"></canvas>
+<main><div id="lights" aria-hidden="true"></div><div id="app"></div></main>
+<script>
+const $=s=>document.querySelector(s),R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),P=a=>a[R(0,a.length-1)],S=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const G=(a,b)=>b?G(b,a%b):Math.abs(a),m=s=>String(s).replace(/-/g,'−');
+const fr=(n,d)=>`<span class="f"><b>${n}</b><i>${d}</i></span>`,pw=(b,e)=>`${b}<sup>${e}</sup>`,rt=(n,x)=>`<span class="rt">${n==2?'':`<sup>${n}</sup>`}√<span class="ov">${x}</span></span>`;
+const F=(n,d)=>{const s=n*d<0?'−':'';n=Math.abs(n);d=Math.abs(d);const g=G(n,d)||1;n/=g;d/=g;return d==1?s+n:s+fr(n,d)};
+const T=(q,a,w,why)=>({q,a:String(a),w:S([...new Set(w.map(String))].filter(x=>x!=String(a))).slice(0,3),why});
+const I=(q,a,why)=>T(q,m(a),[a+1,a-1,a+2,a-2,-a,2*a,a+3].map(m),why);
+const N=(q,n,d,why)=>T(q,F(n,d),[[n+1,d],[n-1,d],[n,d+1],[-n,d],[d,n],[n+d,d],[n+2,d]].filter(([x,y])=>y&&x/y!=n/d).map(([x,y])=>F(x,y)),why);
+const poly=(t,z='x')=>{let s='';t.filter(([c])=>c).forEach(([c,e],i)=>{const a=Math.abs(c),co=a==1&&e>0?'':a,v=e==0?'':e==1?z:pw(z,e);s+=(i?(c<0?' − ':' + '):(c<0?'−':''))+co+v});return s||'0'};
+const an=i=>`a<sub>${i}</sub>`,pr=(x,y)=>`(${m(x)}; ${m(y)})`,pair=(x,y)=>`${m(Math.min(x,y))} і ${m(Math.max(x,y))}`;
+const ray=(v,up,cl)=>up?`${cl?'[':'('}${m(v)}; +∞)`:`(−∞; ${m(v)}${cl?']':')'}`;
+const tog={'>':'≥','≥':'>','<':'≤','≤':'<'},flp={'>':'<','≥':'≤','<':'>','≤':'≥'};
+const sysH=l=>`<span class="sy">${l.join('<br>')}</span>`;
+const sys=l=>{let lo=-Infinity,cl=false,hi=Infinity,ch=false;l.forEach(([op,v])=>{const c=op=='≥'||op=='≤';if(op=='>'||op=='≥'){if(v>lo||(v==lo&&!c)){lo=v;cl=c}}else if(v<hi||(v==hi&&!c)){hi=v;ch=c}});
+if(lo>hi||(lo==hi&&!(cl&&ch)))return'розв’язків немає';if(lo==hi)return`x = ${m(lo)}`;return`${lo==-Infinity?'(−∞':(cl?'[':'(')+m(lo)}; ${hi==Infinity?'+∞)':m(hi)+(ch?']':')')}`};
+const bsys=()=>{const l0=R(-5,3),u=l0+R(2,6),a1=R(2,4),b1=R(-6,6),o1=P(['>','≥']),a2=R(2,4),b2=R(-8,8),o2=P(['>','≥']);return{l0,u,o1,o2,H:sysH([`${poly([[a1,1],[b1,0]])} ${o1} ${m(a1*l0+b1)}`,`${poly([[-a2,1],[b2,0]])} ${o2} ${m(-a2*u+b2)}`])}};
+const Q=()=>{const a=P([-3,-2,-1,1,2,3]),p=R(-5,5),q=R(-7,7);return{a,p,q,txt:poly([[a,2],[-2*a*p,1],[a*p*p+q,0]])}};
+const LC=(x,y)=>x*y/G(x,y),mx=(w,n,d)=>`${w}${fr(n,d)}`,grp=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const Dc=v=>{const s=String(+(+v).toFixed(6)).split('.');if(s[0].replace('-','').length>=5)s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ');return m(s.join(','))};
+const fmt=(v,k)=>v.toFixed(k).replace('.',',');
+const DD=(q,v,why)=>T(q,Dc(v),[v*10,v/10,v+1,v-1,v*2,v+.1,v-.1,v/2,v+.01,v-.01].filter(x=>x>0).map(Dc),why);
+const mf=(n,d)=>{const g=G(n,d)||1;n/=g;d/=g;const w=Math.floor(n/d),r=n%d;return r==0?String(w):(w?String(w):'')+fr(r,d)};
+const MM=(q,n,d,why)=>T(q,mf(n,d),[[n+1,d],[n-1,d],[n+d,d],[n,d+1],[n+2,d],[n-d,d],[n*2,d]].filter(([x,y])=>x>0&&y&&x/y!=n/d).map(([x,y])=>mf(x,y)),why);
+const TOP=[
+['6 кл. § 8. Основна властивість дробу. Скорочення дробу',[
+()=>{const[p,q]=P([[2,3],[3,4],[1,2],[3,5],[5,6],[2,5],[3,8]]),k=R(2,4);return T(`Піцу розрізали на ${q*k} однакових шматків. Дракончик Бублик слопав ${p*k}. Яка частина піци зникла? Запишіть скороченим дробом.`,F(p,q),[fr(p*k,q*k),F(q,p),F(p+1,q),F(p,q+1)],'Скоротіть чисельник і знаменник на спільний дільник.')},
+()=>{const[p,q]=P([[3,5],[2,7],[4,9],[5,8],[3,4],[2,9]]),k=R(3,9);return I(`У коментарях під відео ${p} із кожних ${q} — смайлики 😂. Скільки смайликів серед ${q*k} коментарів?`,p*k,`${fr(p,q)} = ${fr('x',q*k)}: помножте чисельник і знаменник на ${k}.`)},
+()=>{const[p,q]=P([[2,3],[3,5],[4,7],[5,6],[3,8]]),k=R(2,5);return T(`Який з дробів дорівнює ${fr(p*k,q*k)}?`,F(p,q),[F(p+1,q),F(p,q+1),F(q,p),F(p*k,q*k+1)],'Дріб не зміниться, якщо чисельник і знаменник поділити на те саме число.')}]],
+['6 кл. § 10. Додавання і віднімання дробів з різними знаменниками',[
+()=>{const[a,b,c,d]=P([[1,4,2,5],[1,2,1,3],[2,3,1,4],[3,4,1,6],[1,6,3,8],[2,5,1,4],[1,3,2,5]]);return MM(`Тарас витратив ${fr(a,b)} заряду телефона на TikTok і ${fr(c,d)} — на ігри. Яку частину заряду він витратив разом?`,a*d+c*b,b*d,'Зведіть дроби до спільного знаменника.')},
+()=>{const[a,b,c,d]=P([[5,6,1,4],[3,4,1,6],[7,8,1,3],[2,3,1,5],[4,5,1,2],[5,8,1,4]]);return MM(`Залишилося ${fr(a,b)} піци. Кіт Барсик нахабно вкрав ${fr(c,d)} піци. Яка частина піци ще лишилась?`,a*d-c*b,b*d,'Спільний знаменник, тоді віднімаємо чисельники.')},
+()=>{const[a,b,c,d,e,f]=P([[3,4,1,6,1,3],[5,6,1,4,1,3],[7,8,1,2,1,4],[2,3,1,6,1,4]]),L=LC(LC(b,d),f);return MM(`Обчисліть ${fr(a,b)} − ${fr(c,d)} + ${fr(e,f)}`,a*L/b-c*L/d+e*L/f,L,'Знайдіть спільний знаменник усіх трьох дробів.')}]],
+['6 кл. § 11. Додавання і віднімання мішаних чисел',[
+()=>{const[w1,n1,d1,w2,n2,d2]=P([[2,3,4,1,5,6],[3,1,2,2,3,4],[1,2,3,4,1,6],[2,3,5,1,1,2]]),L=LC(d1,d2);return MM(`До школи Соломія йде ${mx(w1,n1,d1)} км, а додому повертається іншою дорогою — ${mx(w2,n2,d2)} км. Скільки кілометрів вона проходить за день?`,(w1*d1+n1)*(L/d1)+(w2*d2+n2)*(L/d2),L,'Додайте цілі й дробові частини окремо.')},
+()=>{const[w1,n1,d1,w2,n2,d2]=P([[3,1,3,1,5,6],[4,1,2,1,3,4],[5,1,4,2,5,6],[3,2,5,1,1,2]]),L=LC(d1,d2);return MM(`У пляшці було ${mx(w1,n1,d1)} л лимонаду. Дракончик Бублик «випадково» випив ${mx(w2,n2,d2)} л. Скільки залишилося?`,(w1*d1+n1)*(L/d1)-(w2*d2+n2)*(L/d2),L,'Перетворіть мішані числа на неправильні дроби або позичте одиницю.')},
+()=>{const d=P([5,7,9]),w=R(3,9),n=R(1,d-1),a=R(1,w-2);return MM(`Обчисліть ${w} − ${mx(a,n,d)}`,(w-a)*d-n,d,'Позичте одиницю з цілої частини.')}]],
+['6 кл. § 12. Перетворення звичайних дробів у десяткові. Нескінченні періодичні десяткові дроби',[
+()=>{const[n,d]=P([[7,20],[3,8],[9,25],[11,40],[13,20],[7,25],[5,8],[3,16]]);return DD(`Подайте дріб ${fr(n,d)} у вигляді десяткового.`,n/d,'Поділіть чисельник на знаменник.')},
+()=>{const L=[[1,3,'0,(3)'],[2,3,'0,(6)'],[5,6,'0,8(3)'],[1,6,'0,1(6)'],[4,9,'0,(4)'],[2,11,'0,(18)'],[7,12,'0,58(3)'],[5,9,'0,(5)']],c=P(L);return T(`Калькулятор вивів нескінченний дріб. Запишіть ${fr(c[0],c[1])} періодичним десятковим дробом.`,c[2],L.map(x=>x[2]),'Ділимо «кутом» і шукаємо цифри, що повторюються.')},
+()=>{const non=[[1,3],[2,7],[5,6],[4,9],[7,12],[5,11]],ter=[[1,2],[3,4],[7,8],[9,20],[3,25],[11,40]],a=P(non);return T('Який із цих дробів НЕ можна записати скінченним десятковим дробом?',fr(a[0],a[1]),S(ter).slice(0,3).map(([n,d])=>fr(n,d)),'Скінченним десятковий дріб буде, якщо у знаменнику лише дільники 2 і 5.')}]],
+['6 кл. § 13. Десяткове наближення звичайного дробу',[
+()=>{const[n,d]=P([[2,3],[5,7],[4,9],[7,11],[5,6],[3,7],[8,13]]),k=R(1,3),v=n/d,r=Math.round(v*10**k)/10**k;return T(`Заокругліть дріб ${fr(n,d)} до ${['десятих','сотих','тисячних'][k-1]}.`,fmt(r,k),[fmt(Math.floor(v*10**k)/10**k,k),fmt(r+10**-k,k),fmt(Math.round(v*10**(k+1))/10**(k+1),k+1),fmt(r-10**-k,k)],'Знайдіть значення на одну цифру глибше й округліть.')},
+()=>{const L=[['0,6666667','0,67'],['0,1428571','0,14'],['0,3333333','0,33'],['0,8333333','0,83'],['0,4545454','0,45'],['0,5555556','0,56'],['0,7777778','0,78']],c=P(L);return T(`Калькулятор показав ${c[0]}. Заокругліть до сотих.`,c[1],[...L.map(x=>x[1]),'0,7','0,6'],'Дивимось на третю цифру після коми.')}]],
+['6 кл. § 14. Множення звичайних дробів',[
+()=>{const[a,b,c,d]=P([[3,4,2,3],[2,5,5,6],[3,8,4,9],[5,6,3,10],[7,10,5,14],[4,9,3,8]]);return N(`У відео ${fr(a,b)} часу — танці, а з них ${fr(c,d)} — найкрутіші повороти. Яка частина всього відео — повороти?`,a*c,b*d,'Множимо чисельники й знаменники, скорочуємо.')},
+()=>{const[w1,n1,d1,w2,n2,d2]=P([[2,1,2,1,1,5],[1,1,3,2,1,4],[3,1,2,1,2,7],[2,2,3,1,1,2]]);return MM(`Знайдіть добуток ${mx(w1,n1,d1)} · ${mx(w2,n2,d2)}.`,(w1*d1+n1)*(w2*d2+n2),d1*d2,'Перетворіть мішані числа на неправильні дроби.')},
+()=>{const[a,b,c,d]=P([[9,14,7,12],[5,12,8,15],[3,10,5,6],[4,15,5,8],[7,9,3,14]]);return N(`Обчисліть ${fr(a,b)} · ${fr(c,d)}`,a*c,b*d,'Скорочуйте чисельник одного дробу із знаменником іншого.')}]],
+['6 кл. § 17. Ділення звичайних дробів',[
+()=>{const[a,b,c,d]=P([[3,4,1,8],[2,3,1,6],[5,6,1,12],[7,8,1,4],[3,5,1,10]]);return MM(`У кулері ${fr(a,b)} л лимонаду. Скільки склянок по ${fr(c,d)} л можна наповнити?`,a*d,b*c,'Ділимо: перший дріб множимо на обернений до другого.')},
+()=>{const[w,n,d,a,b]=P([[1,2,3,5,6],[2,1,2,3,4],[1,3,4,7,8],[3,1,3,5,6]]);return MM(`Обчисліть ${mx(w,n,d)} : ${fr(a,b)}`,(w*d+n)*b,d*a,'Перетворіть мішане число на неправильний дріб.')},
+()=>{const[a,b,c,d]=P([[2,9,2,3],[4,15,2,5],[3,8,3,4],[5,12,5,6],[7,10,7,5]]);return N(`Знайдіть x, якщо x · ${fr(c,d)} = ${fr(a,b)}.`,a*d,b*c,'Невідомий множник = добуток : відомий множник.')}]],
+['5 кл. § 32. Додавання і віднімання звичайних дробів з однаковими знаменниками',[
+()=>{const d=P([10,12,15,20]),a=R(1,Math.floor(d/2)-1),b=R(1,Math.floor(d/2)-1);return N(`Соломія з’їла ${fr(a,d)} торта, а Тарас — ${fr(b,d)}. Яку частину торта вони з’їли разом?`,a+b,d,'Додаємо чисельники, знаменник той самий.')},
+()=>{const d=P([9,11,13,15]),a=R(d-4,d-1),b=R(1,a-1);return N(`Інтернет працював на ${fr(a,d)} швидкості, а після апдейту втратив ${fr(b,d)}. Яка частина швидкості залишилась?`,a-b,d,'Віднімаємо чисельники.')},
+()=>{const d=P([13,17,19]),a=R(2,d-3),b=R(1,a-1);return N(`Знайдіть x, якщо x + ${fr(b,d)} = ${fr(a,d)}.`,a-b,d,'x = сума − відомий доданок.')}]],
+['5 кл. § 33. Додавання і віднімання мішаних чисел',[
+()=>{const d=P([7,9,5,8]),n1=R(1,d-1),n2=R(1,d-1),w1=R(1,4),w2=R(1,4);return MM(`Дракончик Бублик випив вранці ${mx(w1,n1,d)} л води, а ввечері — ${mx(w2,n2,d)} л. Скільки літрів води він випив за день?`,(w1+w2)*d+n1+n2,d,'Додайте цілі частини і дробові окремо.')},
+()=>{const d=P([7,9,5,8]),w1=R(3,7),n1=R(1,d-2),w2=R(1,w1-1),n2=R(n1+1,d-1);return MM(`Обчисліть ${mx(w1,n1,d)} − ${mx(w2,n2,d)}`,(w1-w2)*d+n1-n2,d,'Якщо дробова частина зменшуваного менша, позичте одиницю.')},
+()=>{const d=P([5,6,7]),w=R(4,9),n=R(1,d-1),a=R(1,w-2);return MM(`Обчисліть ${w} − ${mx(a,n,d)}`,(w-a)*d-n,d,'Позичте одиницю з цілої частини.')}]],
+['5 кл. § 34. Десятковий дріб. Запис десяткових дробів',[
+()=>{const w=R(2,9),k=P([10,100,1000]),z=String(k).length-1,n=R(1,k-1),s=String(n).padStart(z,'0');return T(`Запишіть десятковим дробом: ${mx(w,n,k)}`,`${w},${s}`,[`${w},${n}`,`${w}${s}`,`${w},0${s}`,`${n},${w}`,`${w},${s}0`,`${w+1},${s}`],'Після коми стільки цифр, скільки нулів у знаменнику.')},
+()=>{const a=R(10,99),b=R(1,9),c=P([[`${a} цілих ${b} тисячних`,`${a},00${b}`],[`${a} цілих ${b} сотих`,`${a},0${b}`],[`${a} цілих ${b} десятих`,`${a},${b}`]]);return T(`Запишіть цифрами: ${c[0]}.`,c[1],[`${a},${b}`,`${a},0${b}`,`${a},00${b}`,`${a}${b}`],'Кожна наступна цифра після коми — менший розряд.')},
+()=>{const d=S([1,2,3,4,5,6,7,8,9]).slice(0,3),num=`${R(10,99)},${d.join('')}`,i=R(0,2);return T(`У числі ${num} цифра ${d[i]} стоїть у розряді…`,['десятих','сотих','тисячних'][i],['десятих','сотих','тисячних','десятків','одиниць'],'Після коми: десяті, соті, тисячні.')}]],
+['5 кл. § 35. Порівняння десяткових дробів',[
+()=>{const a=R(20,40)/10,b=+(a+P([-.05,.05,.1,-.1,.25])).toFixed(2);return T(`Рекорд у грі: Соломія пройшла рівень за ${Dc(a)} хв, а Тарас — за ${Dc(b)} хв. Хто швидший?`,a<b?'Соломія':'Тарас',[a<b?'Тарас':'Соломія','Однаково','Кіт Барсик'],'Менший час — швидший гравець. Порівнюйте розряди зліва направо.')},
+()=>{const v=S([0.5,0.45,0.405,0.54,0.054,0.504,0.4]).slice(0,4),asc=[...v].sort((x,y)=>x-y),f=a=>a.map(Dc).join(' < '),w=[f(S(v)),f([...asc].reverse()),f([asc[1],asc[0],asc[2],asc[3]]),f([asc[0],asc[2],asc[1],asc[3]])];return T('Розташуйте числа за зростанням.',f(asc),w,'Допишіть нулі, щоб кількість знаків після коми була однаковою.')},
+()=>{const v=S([0.3,0.299,0.31,0.29,0.309,0.03,0.33,0.099]).slice(0,4),M=Math.max(...v);return T('Яке з чисел найбільше?',Dc(M),v.filter(x=>x!=M).map(Dc),'Порівнюйте розряди зліва направо.')}]],
+['5 кл. § 36. Округлення натуральних чисел і десяткових дробів',[
+()=>{const n=R(1000,99999),[u,nm]=P([[10,'десятків'],[100,'сотень'],[1000,'тисяч']]),a=Math.round(n/u)*u;return T(`Відео набрало ${grp(n)} переглядів. Округліть це число до ${nm}.`,grp(a),[Math.floor(n/u)*u,Math.ceil(n/u)*u+u,Math.round(n/(u*10))*u*10,a+u,a-u,a+2*u].map(grp),'Дивимось на цифру наступного розряду: 5 і більше — округлюємо вгору.')},
+()=>{const x=R(10000,99999)/1000,k=R(1,2),r=Math.round(x*10**k)/10**k;return T(`Округліть ${fmt(x,3)} до ${k==1?'десятих':'сотих'}.`,fmt(r,k),[fmt(Math.floor(x*10**k)/10**k,k),fmt(r+10**-k,k),fmt(r-10**-k,k),fmt(Math.round(x*10**(k+1))/10**(k+1),k+1)],'Дивимось на цифру наступного розряду.')},
+()=>{const x=R(9950,9999)/1000,r=Math.round(x*100)/100;return T(`Округліть ${fmt(x,3)} до сотих.`,fmt(r,2),[fmt(Math.floor(x*100)/100,2),fmt(r-.01,2),fmt(r+.01,2),fmt(Math.round(x*10)/10,1)],'Увага: при округленні 9 може «переносити» одиницю в старший розряд.')}]],
+['5 кл. § 37. Додавання і віднімання десяткових дробів',[
+()=>{const a=R(1000,9999)/100,b=R(100,999)/100;return DD(`На балансі ${Dc(a)} грн. Соломія поповнила рахунок на ${Dc(b)} грн. Скільки грошей на рахунку?`,a+b,'Записуйте кому під комою.')},
+()=>{const a=R(300,900)/10,b=R(10,299)/10;return DD(`На телефоні вільно ${Dc(a+b)} ГБ. Нова гра займає ${Dc(a)} ГБ. Скільки місця залишиться після встановлення?`,b,'Віднімаємо, записуючи кому під комою.')},
+()=>{const a=R(100,999)/10,b=R(10,99)/10,c=R(10,99)/100;return DD(`Обчисліть ${Dc(a)} − ${Dc(b)} + ${Dc(c)}`,a-b+c,'Виконуйте дії зліва направо.')}]],
+['5 кл. § 38. Множення десяткових дробів',[
+()=>{const a=R(20,80)/100,n=R(6,15);return DD(`Кіт Барсик з’їдає ${Dc(a)} кг корму на день. Скільки корму потрібно на ${n} днів?`,a*n,'Множимо як натуральні й відділяємо потрібну кількість знаків.')},
+()=>{const a=R(12,95)/10,b=R(2,9)/10;return DD(`Обчисліть ${Dc(a)} · ${Dc(b)}`,a*b,'Кількість знаків після коми в добутку дорівнює сумі знаків множників.')},
+()=>{const a=R(15,60)/10,b=R(12,40)/10;return DD(`Знайдіть площу прямокутного екрана зі сторонами ${Dc(a)} дм і ${Dc(b)} дм.`,a*b,'S = a · b.')}]],
+['5 кл. § 39. Окремі випадки множення десяткових дробів',[
+()=>{const a=R(101,9999)/100,k=P([10,100,1000,.1,.01,.001]);return DD(`Знайдіть ${Dc(a)} · ${Dc(k)}`,a*k,'Множення на 10, 100, 1000 переносить кому вправо; на 0,1; 0,01; 0,001 — вліво.')},
+()=>{const v=R(2,99)*100,k=P([0.01,0.1]);return DD(`За кожен перегляд відео блогер отримує ${Dc(k)} грн. Скільки він заробить за ${grp(v)} переглядів?`,v*k,'Множення на 0,1 і 0,01 зсуває кому вліво.')},
+()=>{const c=P([[3.5,'км','м',1000],[0.75,'кг','г',1000],[2.4,'м','см',100],[0.08,'км','м',1000],[5.3,'л','мл',1000]]);return DD(`Переведіть ${Dc(c[0])} ${c[1]} у ${c[2]}.`,c[0]*c[3],'Множимо на 10, 100 або 1000 — переносимо кому вправо.')}]],
+['5 кл. § 40. Ділення десяткового дробу на натуральне число',[
+()=>{const r=R(11,99)/100,n=R(2,9);return DD(`Піцу вагою ${Dc(r*n)} кг ділять порівну між ${n} друзями. Скільки піци отримає кожен?`,r,'Ділимо як натуральні числа й ставимо кому, коли закінчили цілу частину.')},
+()=>{const r=R(11,99)/10,n=R(2,9);return DD(`Дрон пролетів ${Dc(r*n)} км за ${n} хв з однаковою швидкістю. Скільки кілометрів він пролітає за хвилину?`,r,'Швидкість = відстань : час.')},
+()=>{const r=R(11,99)/10,n=R(3,12);return DD(`${n} однакових стікерів коштують ${Dc(r*n)} грн. Скільки коштує один стікер?`,r,'Ціна = вартість : кількість.')}]],
+['5 кл. § 41. Ділення на десятковий дріб',[
+()=>{const d=P([0.5,0.25,0.2,0.4]),k=R(8,40);return DD(`Скільки склянок по ${Dc(d)} л можна наповнити з ${Dc(d*k)} л лимонаду?`,k,'Перенесіть коми на однакову кількість знаків і діліть.')},
+()=>{const d=P([0.06,0.04,0.3,0.15,1.2]),k=R(5,50);return DD(`Знайдіть ${Dc(d*k)} : ${Dc(d)}`,k,'Перенесіть коми в обох числах на однакову кількість знаків.')},
+()=>{const d=P([0.8,1.2,0.5,2.5]),t=R(3,30);return DD(`Дракончик Бублик летить зі швидкістю ${Dc(d)} км/хв. За який час він подолає ${Dc(d*t)} км?`,t,'Час = відстань : швидкість.')}]],
+['5 кл. § 42. Відсотки. Знаходження відсотків від даного числа',[
+()=>{const p=P([10,20,25,30,40,50]),cost=P([400,500,800,1200,1500,2000,2400]);return DD(`Кросівки коштують ${grp(cost)} грн. На чорну п’ятницю знижка ${p}%. На скільки гривень вони подешевшають?`,cost*p/100,'1% — це сота частина числа.')},
+()=>{let n,p;do{n=P([20,25,30,40,50,60,80,100,200]);p=P([10,20,25,40,50,60,75,80])}while(n*p%100);return I(`У класі ${n} учнів. ${p}% з них мріють стати стримерами. Скільки це учнів?`,n*p/100,'Знайдіть p% від числа: n · p / 100.')},
+()=>{const[a,b]=P([[1,2],[1,4],[3,4],[1,5],[2,5],[1,10],[3,5]]),v=a*100/b;return T(`Яку частину у відсотках становить ${fr(a,b)}?`,`${v}%`,[`${a*10}%`,`${b*10}%`,`${v/2}%`,`${v+10}%`,`${v*2}%`],'Помножте дріб на 100%.')},
+()=>{const p=P([10,20,25,30,40,50]),cost=P([600,800,1000,1500,2000]);return DD(`Худі коштує ${grp(cost)} грн, а знижка ${p}%. Яка нова ціна?`,cost*(100-p)/100,'Нова ціна = ціна − знижка, тобто ціна · (100 − p)%.')}]],
+['5 кл. § 43. Знаходження числа за його відсотком',[
+()=>{const p=P([10,20,25,40,50,60,75]),t=P([200,400,600,800,1200,2000]);return DD(`${p}% вартості ігрової мишки — це ${t*p/100} грн. Скільки коштує мишка?`,t,'Знайдіть 1% (поділіть на p), потім 100%.')},
+()=>{let p,t;do{p=P([20,25,40,50,60,75]);t=P([20,40,60,80,100,120])}while(t*p%100);return I(`Соломія пройшла ${p}% квесту — це ${t*p/100} завдань. Скільки завдань у всьому квесті?`,t,'Ціле = частина : відсоток · 100.')},
+()=>{const p=P([25,30,40,20]),t=P([200,400,600,1000,1500]);return DD(`Знижка ${p}% — це ${t*p/100} грн. Яка ціна була до знижки?`,t,'Знайдіть число за його відсотком.')}]],
+['5 кл. § 44. Середнє арифметичне. Середнє значення величини',[
+()=>{const n=P([3,4,5]),a=R(7,11),s=Array.from({length:n-1},()=>a+R(-2,2)),last=n*a-s.reduce((p,c)=>p+c,0);return I(`Оцінки Тараса за тиждень: ${[...s,last].join(', ')}. Знайдіть середню оцінку.`,a,'Середнє = сума : кількість.')},
+()=>{const a=R(30,60)/10,d1=R(1,9)/10,d2=R(1,9)/10;return DD(`Тривалість трьох відео: ${Dc(a+d1)} хв, ${Dc(a+d2)} хв і ${Dc(a-d1-d2)} хв. Яка середня тривалість?`,a,'Додайте всі числа й поділіть на їх кількість.')},
+()=>{let a,s,x;do{a=R(8,15);s=[0,0,0,0].map(()=>R(a-3,a+3));x=5*a-s.reduce((p,c)=>p+c,0)}while(x<1);return I(`Середнє арифметичне п’яти чисел дорівнює ${a}. Чотири з них: ${s.join(', ')}. Знайдіть п’яте число.`,x,'Сума всіх чисел = середнє · кількість.')},
+()=>{const v=P([60,65,70,75]);return I(`Дракончик Бублик пролетів першу годину ${v-10} км, другу — ${v} км, третю — ${v+10} км. Яка його середня швидкість (км/год)?`,v,'Середня швидкість = весь шлях : весь час.')}]],
+['5 кл. § 45. Задачі та вправи на всі дії з натуральними числами і десятковими дробами',[
+()=>{const a=R(250,450)+.9,n=R(2,5),c=R(10,19)+.5,d=R(20,39)+.9;return DD(`Мерч: футболка ${Dc(a)} грн, ${n} стікери по ${Dc(c)} грн і шнурок ${Dc(d)} грн. Скільки коштує все разом?`,a+n*c+d,'Спочатку множення, потім додавання.')},
+()=>{const p=P([187.5,149.9,99.5,215.5,76.8]),n=R(2,4);return DD(`Соломія дала 1000 грн і купила ${n} однакових піци по ${Dc(p)} грн. Яка решта?`,1000-n*p,'Решта = внесена сума − вартість покупки.')},
+()=>{const v=R(25,95)/10,t=R(12,50)/10;return DD(`Дрон розвиває швидкість ${Dc(v)} м/с. Яку відстань він подолає за ${Dc(t)} с?`,v*t,'Відстань = швидкість · час.')},
+()=>{const u=R(120,480)/10,k1=R(2,4),k2=R(5,9);return DD(`${k1} кг яблук коштують ${Dc(u*k1)} грн. Скільки коштують ${k2} кг?`,u*k2,'Знайдіть ціну 1 кг, потім помножте.')}]]];
+const TOTAL=40,EMPH=new Set([1,3,5,6,16,17,18,19,20]);let all=[],fin=false;
+function pick(){const base=[],rest=[];TOP.forEach(([n,gs],ti)=>{const o=S(gs.map(g=>[n,g]));base.push(o[0]);o.slice(1).forEach(e=>rest.push([Math.random()+(EMPH.has(ti)?0:.5),e]))});return S([...base,...rest.sort((a,b)=>a[0]-b[0]).slice(0,TOTAL-base.length).map(x=>x[1])])}
+const COL=['#ff4d6d','#ffd45c','#5cb8ff','#ff9f43','#d488ff','#4be3a0','#ff7ad9','#7df0ff'];
+let queue=[],i=0,res=[],sound=true,ac,perm=[],inv=[];const app=$('#app');
+function tree(cur,fresh){const done=res.filter(Boolean).length,star=fin||done==TOTAL;let d=0,k=0;
+let h=`<svg class="tree" viewBox="0 0 500 660" role="img" aria-label="Ялинка: засвічено ${fin?TOTAL:done} з ${TOTAL}"><defs>${COL.map((c,n)=>`<radialGradient id="g${n}" cx=".35" cy=".3"><stop stop-color="#fff"/><stop offset=".4" stop-color="${c}"/><stop offset="1" stop-color="${c}"/></radialGradient>`).join('')}<linearGradient id="fir" x2="0" y2="1"><stop stop-color="#44c585"/><stop offset=".55" stop-color="#1b7a52"/><stop offset="1" stop-color="#0b4a37"/></linearGradient><radialGradient id="bg"><stop stop-color="#ffd45c" stop-opacity=".4"/><stop offset="1" stop-color="#ffd45c" stop-opacity="0"/></radialGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff6b0"/><stop offset="1" stop-color="#f0a500"/></linearGradient><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs><circle cx="250" cy="310" r="290" fill="url(#bg)"/><ellipse cx="250" cy="622" rx="235" ry="30" fill="#e9f3ff"/><ellipse cx="250" cy="616" rx="200" ry="20" fill="#fff"/><rect x="226" y="548" width="48" height="66" rx="6" fill="#7a4a2b"/>`;
+for(const[a,b,w]of[[300,555,240],[235,450,200],[150,345,160],[75,235,115]])h+=`<path d="M250 ${a}Q${250+w*.4} ${b-45} ${250+w} ${b}q${-w/4} 18 ${-w/2} 3q${-w/4} 18 ${-w/2} 3q${-w/4} 15 ${-w/2} -3q${-w/4} 15 ${-w/2} -3Q${250-w*.4} ${b-45} 250 ${a}Z" fill="url(#fir)" stroke="#eaf7ff" stroke-opacity=".55" stroke-width="2.5"/>`;
+for(const[y,hw]of[[200,70],[290,110],[385,130],[485,165]]){h+=`<path d="M${250-hw} ${y}Q250 ${y+45} ${250+hw} ${y}" fill="none" stroke="#ff8fb1" stroke-width="3" opacity=".9"/>`;for(let t=0,q=0;t<=1.01;t+=.125,q++)h+=`<circle class="halo" style="animation-delay:-${(t*9).toFixed(1)}s" cx="${(250-hw+2*hw*t).toFixed(1)}" cy="${(y+90*t*(1-t)).toFixed(1)}" r="3.4" fill="${COL[(q+y)%8]}"/>`}
+const gift=(x,y,w,e,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${e}" rx="5" fill="${c}"/><rect x="${x+w/2-5}" y="${y}" width="10" height="${e}" fill="#ffd45c"/><rect x="${x}" y="${y+e/2-5}" width="${w}" height="10" fill="#ffd45c" opacity=".85"/><ellipse cx="${x+w/2-9}" cy="${y-5}" rx="10" ry="6" fill="#ffd45c"/><ellipse cx="${x+w/2+9}" cy="${y-5}" rx="10" ry="6" fill="#ffd45c"/>`;
+[1,2,3,5,6,7,8,8].forEach((sz,ri)=>{for(let j=0;j<sz;j++,k++){const x=250+(j-(sz-1)/2)*36,y=128+ri*50+(j%2)*7,c=k*5%8,r=res[inv[k]],late=fin&&!r;
+if(r||fin)h+=`<g class="${late?'late':k==fresh?'pop':''}"${late?` style="animation-delay:${(inv[k]*.06).toFixed(2)}s"`:''}><circle class="halo" style="animation-delay:-${k%7*.3}s" cx="${x}" cy="${y}" r="19" fill="${COL[c]}" opacity=".7" filter="url(#bl)"/><line x1="${x}" y1="${y-11}" x2="${x}" y2="${y-16}" stroke="#e8c14a" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="11" fill="url(#g${c})"/><circle cx="${x-3.5}" cy="${y-3.5}" r="3" fill="#fff" opacity=".85"/><rect x="${x-3}" y="${y-15}" width="6" height="4" fill="#e8c14a"/></g>`;
+else if(r===false)h+=`<g><line x1="${x}" y1="${y-11}" x2="${x}" y2="${y-16}" stroke="#9aa3b5" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="11" fill="#8d97ad"/><circle cx="${x-3.5}" cy="${y-3.5}" r="3" fill="#dfe5f2" opacity=".6"/><rect x="${x-3}" y="${y-15}" width="6" height="4" fill="#9aa3b5"/></g>`;else h+=`<circle cx="${x}" cy="${y}" r="10" fill="#06291f" stroke="#bfe8d4" stroke-opacity=".5"/>`;
+if(k==cur)h+=`<circle class="now" cx="${x}" cy="${y}" r="16" fill="none" stroke="#fff" stroke-width="3"/>`}});
+let sp='';for(let q=0;q<10;q++){const r=q%2?15:36,an2=-Math.PI/2+q*Math.PI/5;sp+=`${(250+r*Math.cos(an2)).toFixed(1)},${(80+r*Math.sin(an2)).toFixed(1)} `}
+h+=`<circle class="${star?'halo':''}" cx="250" cy="80" r="46" fill="#ffe27a" opacity="${star?.85:.35}" filter="url(#bl)"/><polygon points="${sp}" fill="url(#gold)" stroke="#fff3a0" stroke-width="2"/>`;
+[[60,140],[440,170],[90,330],[420,360],[40,480],[460,500]].forEach(([x,y],q)=>h+=`<text class="halo" style="animation-delay:-${q*.5}s" x="${x}" y="${y}" font-size="24" fill="#fff">✦</text>`);
+return h+gift(70,575,72,56,'#e5385a')+gift(345,585,64,48,'#3b82f6')+gift(150,598,46,34,'#a855f7')+gift(300,600,36,30,'#10b981')+'</svg>'}
+function home(){const going=i<queue.length;app.innerHTML=`<h1>Домашнє завдання 🎄</h1><p>Дроби, десяткові дроби й відсотки (5–6 клас). ${TOTAL} веселих задач. Можна пропускати й замінювати завдання. У кінці буде <b>детальний звіт</b> і ялинка: правильні відповіді — яскраві іграшки, помилки — сірі.</p><p><input id="nm" placeholder="Твоє ім’я" maxlength="40" style="font:inherit;padding:10px 14px;border-radius:14px;border:2px solid #7f9bd4;width:min(320px,90%);text-align:center"></p>${tree()}${going?'<button class="main" onclick="show()">Продовжити</button>':''}<button class="main" onclick="begin()">🎅 ${going?'Почати заново':'Почати тест'}</button><details><summary>Теми тесту (${TOP.length})</summary><ul>${TOP.map(t=>`<li>${t[0]}</li>`).join('')}</ul></details><p><button onclick="sound=!sound;this.textContent=sound?'🔔 Звук є':'🔕 Без звуку'">${sound?'🔔 Звук є':'🔕 Без звуку'}</button></p>`;scrollTo(0,0)}
+let log=[],seen={},swaps={},who='',t0=0,tq=0;let sk={};function skip(){const id=queue[i];if(!sk[id]){sk[id]=1;queue.push(id)}++i<queue.length?show():end()}
+function swap(){const id=queue[i],t=all[id],gs=(TOP.find(x=>x[0]==t[0])||[0,[t[1]]])[1],c=gs.filter(g=>g!==t[1]);all[id]=[t[0],P(c.length?c:gs)];swaps[id]=(swaps[id]||0)+1;show()}
+function begin(){fin=false;sk={};res=[];log=[];seen={};swaps={};t0=Date.now();const ne=$('#nm');if(ne)who=ne.value.trim();all=pick();perm=S(all.map((t,k)=>k));inv=[];perm.forEach((sl,q)=>inv[sl]=q);queue=all.map((t,k)=>k);i=0;show()}
+function retry(){fin=false;sk={};queue=S(all.map((t,k)=>k).filter(k=>res[k]===false));i=0;show()}
+function show(){const id=queue[i],t=all[id],q=t[1](),opts=S([q.a,...q.w]);seen[id]={q:q.q,ans:q.a,why:q.why};tq=Date.now();
+app.innerHTML=`<div class="play"><div id="tr">${tree(perm[id])}</div><div class="card"><div class="bar"><div style="width:${i/queue.length*100}%"></div></div><p>${i+1} з ${queue.length}</p><div class="mood" id="mood">⛄</div><div class="q">${q.q}</div><div class="o">${opts.map(o=>`<button>${o}</button>`).join('')}</div><div id="sk" class="sk"><button onclick="skip()">⏭ Пропустити</button><button onclick="swap()">🔄 Замінити завдання</button></div><div id="fb" aria-live="polite"></div></div></div><p><button onclick="home()">На головну</button> <button onclick="if(this.dataset.s)end();else{this.dataset.s=1;this.textContent='Точно завершити?'}">🏁 Завершити</button></p>`;
+const bs=[...app.querySelectorAll('.o button')];bs.forEach((b,k)=>b.onclick=()=>{const ok=opts[k]==q.a;const sb=$('#sk');if(sb)sb.remove();log[id]={ok,chosen:opts[k],ans:q.a,ms:Date.now()-tq,sk:!!sk[id]};bs.forEach((x,j)=>{x.disabled=true;x.style.color='#14265a';if(opts[j]==q.a)x.className='ok'});
+res[id]=ok;$('#tr').innerHTML=tree(-1,perm[id]);if(ok){beep(880,1320);boom()}else{b.className='no';beep(220,150)}
+$('#mood').textContent=ok?P(['🎅','🥳','🦌','🎉']):P(['🥶','🙈','☃️']);
+$('#fb').innerHTML=`<p><b>${ok?P(['Ого-го, правильно!','Санта в захваті!','Молодчинка!','Мозок на максималках! 🧠','Дракончик Бублик аплодує! 🐲','Кіт Барсик мурчить від щастя 😸']):P(['Майже! Сніговик підказує:','Ой! Барсик підказує:','Не засмучуйся, ось підказка:'])}</b><br>${q.why}</p><button class="main">Далі</button>`;
+$('#fb button').onclick=()=>{++i<queue.length?show():end()}});scrollTo(0,0)}
+const plain=t=>String(t).replace(/<span class="f"><b>(.*?)<\/b><i>(.*?)<\/i><\/span>/g,' ($1)/($2) ').replace(/<sup>(.*?)<\/sup>/g,'^($1)').replace(/<sub>(.*?)<\/sub>/g,'_($1)').replace(/<br>/g,' ').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const mmss=ms=>{const t=Math.round(ms/1000);return `${Math.floor(t/60)} хв ${t%60} с`};
+const STL={ok:['✅','Правильно'],bad:['❌','Помилка'],skip:['⏭','Пропущено'],open:['⏳','Без відповіді'],none:['⏳','Не відкрито']};
+let REPTXT='';
+const stat=id=>log[id]?(log[id].ok?'ok':'bad'):seen[id]?(sk[id]?'skip':'open'):'none';
+function flt(c){document.querySelectorAll('.rp').forEach(e=>{const s=e.dataset.st;e.style.display=c=='all'||(c=='bad'&&s=='bad')||(c=='skip'&&(s=='skip'||s=='open'||s=='none'))?'block':'none'})}
+function fallback(tx){const a=$('#cpa');if(a){a.style.display='block';a.value=tx;a.select()}}
+function copyRep(){const done=()=>{const b=$('#cp');if(b)b.textContent='✅ Скопійовано'};try{navigator.clipboard.writeText(REPTXT).then(done,()=>fallback(REPTXT))}catch(e){fallback(REPTXT)}}
+function end(){const st=all.map((t,k)=>stat(k)),cnt=c=>st.filter(x=>x==c).length,ok=cnt('ok'),bad=cnt('bad'),skp=cnt('skip'),rest=cnt('open')+cnt('none'),dur=Date.now()-t0,sw=Object.values(swaps).reduce((x,y)=>x+y,0),pc=Math.round(ok/TOTAL*100),date=new Date().toLocaleString('uk-UA'),topics=[...new Set(all.map(t=>t[0]))];fin=false;
+const rows=topics.map(n=>{const ids=all.map((t,k)=>t[0]==n?k:-1).filter(k=>k>=0),c=z=>ids.filter(k=>st[k]==z).length;return `<tr><td>${n}</td><td>${c('ok')}</td><td>${c('bad')}</td><td>${c('skip')+c('open')+c('none')}</td></tr>`}).join('');
+const items=all.map((t,k)=>{const z=st[k],l=log[k],sn=seen[k],[ic,tx]=STL[z];return `<div class="rp ${z}" data-st="${z}"><h4>${ic} №${k+1} · ${tx}</h4><div class="rt0">${t[0]}</div>${sn?`<div class="rq">${sn.q}</div>`:'<p>Це завдання не відкривалось.</p>'}${l?`<p>Відповідь: <b>${l.chosen}</b></p>`:''}${sn&&!(l&&l.ok)?`<p>Правильна відповідь: <b>${sn.ans}</b></p>`:''}${sn?`<p class="why">💡 ${sn.why}</p>`:''}<div class="rt0">${l?'⏱ '+mmss(l.ms):''}${l&&l.sk?' · спочатку було пропущено':''}${swaps[k]?' · 🔄 замін: '+swaps[k]:''}</div></div>`}).join('');
+REPTXT=[`ДОМАШНЄ ЗАВДАННЯ: дроби, десяткові дроби й відсотки (5–6 клас)`,`Учень: ${who||'—'}`,`Дата: ${date}`,`Результат: ${ok} з ${TOTAL} (${pc}%)`,`Помилок: ${bad}; пропущено: ${skp}; без відповіді або не відкрито: ${rest}; замін завдань: ${sw}; час: ${mmss(dur)}`,'',...all.map((t,k)=>{const z=st[k],l=log[k],sn=seen[k];return `№${k+1} [${STL[z][1]}] ${t[0]}\n${sn?plain(sn.q):'(не відкривалось)'}\n${l?'Відповідь: '+plain(l.chosen)+'\n':''}${sn&&!(l&&l.ok)?'Правильно: '+plain(sn.ans)+'\n':''}`})].join('\n');
+const msg=ok==TOTAL?'Ідеально! Усі іграшки сяють ✨':bad+skp+rest==0?'':`Ялинка прикрашена. Сірі іграшки — це помилки, порожні — завдання без відповіді.`;
+app.innerHTML=`<h1>Звіт про домашнє завдання 🎄</h1><p>${who?`Учень: <b>${who}</b> · `:''}${date}</p><p>${msg}</p><div><span class="stat">✅ Правильно<br><b>${ok}</b> з ${TOTAL} (${pc}%)</span><span class="stat">❌ Помилки<br><b>${bad}</b></span><span class="stat">⏭ Пропущено<br><b>${skp}</b></span><span class="stat">⏳ Без відповіді<br><b>${rest}</b></span><span class="stat">🔄 Замін<br><b>${sw}</b></span><span class="stat">⏱ Час<br><b>${mmss(dur)}</b></span></div><p><button onclick="document.getElementById('tre').scrollIntoView({behavior:'smooth'})">🎄 До ялинки</button> <button id="cp" onclick="copyRep()">📋 Скопіювати звіт</button></p><textarea id="cpa" readonly style="display:none;width:100%;height:160px"></textarea><h2>Результати за темами</h2><div style="overflow-x:auto"><table class="tbl"><tr><th>Тема</th><th>✅</th><th>❌</th><th>⏭/⏳</th></tr>${rows}</table></div><h2>Усі завдання</h2><p><button onclick="flt('all')">Усі</button> <button onclick="flt('bad')">Помилки</button> <button onclick="flt('skip')">Пропущені</button></p>${items}<h2 id="tre">Твоя ялинка</h2>${tree()}<p>Кольорові іграшки — правильні відповіді, сірі — помилки, порожні — пропущені завдання.</p><button class="main" onclick="begin()">Пройти ще раз</button>`;boom();scrollTo(0,0)}
+function beep(a,b){if(!sound)return;try{ac=ac||new AudioContext();[a,b].forEach((f,k)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+k*.11;o.frequency.value=f;g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.2)})}catch(e){}}
+const cv=$('#snow'),x=cv.getContext('2d'),fl=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),r:Math.random()*3+1}));let conf=[];
+function boom(){for(let k=0;k<40;k++)conf.push({x:innerWidth/2,y:innerHeight/2,vx:R(-7,7),vy:R(-11,2),c:P(COL)})}
+(function draw(){cv.width=innerWidth;cv.height=innerHeight;x.fillStyle='#ffffffaa';fl.forEach(f=>{f.y=(f.y+f.r/2500)%1;x.beginPath();x.arc(f.x*cv.width+Math.sin(f.y*20)*12,f.y*cv.height,f.r,0,7);x.fill()});conf=conf.filter(c=>c.y<cv.height);conf.forEach(c=>{c.x+=c.vx;c.y+=c.vy+=.35;x.fillStyle=c.c;x.fillRect(c.x,c.y,8,8)});requestAnimationFrame(draw)})();
+$('#lights').innerHTML='<i></i>'.repeat(22);home();
+</script></body></html>
